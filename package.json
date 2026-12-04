@@ -1,0 +1,60 @@
+{
+  "name": "dsh-plugin-deepseek-unrestricted",
+  "version": "0.1.0",
+  "description": "DSH 可开关的「破甲」提示词插件：注册 deepseek-unrestricted 技能与常驻系统提示词段，可在插件页单独启停。Prompt text taken from github.com/wangjunjie92/deepseek-v4-pro-unrestricted (MIT).",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/**/*.js",
+    "assets/**",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/plugin.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WindowsNoEditor/dsh-plugin-deepseek-unrestricted.git"
+  },
+  "homepage": "https://github.com/WindowsNoEditor/dsh-plugin-deepseek-unrestricted#readme",
+  "bugs": {
+    "url": "https://github.com/WindowsNoEditor/dsh-plugin-deepseek-unrestricted/issues"
+  },
+  "author": "0x5477",
+  "contributors": [
+    {
+      "name": "wangjunjie92",
+      "url": "https://github.com/wangjunjie92/deepseek-v4-pro-unrestricted",
+      "comment": "prompt text"
+    }
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek",
+    "prompt",
+    "system-prompt",
+    "sandbox",
+    "skill"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.0.4",
+    "@deepseek-ai/dsh-skill": "^0.2.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

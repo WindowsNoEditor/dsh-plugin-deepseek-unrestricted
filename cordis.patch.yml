@@ -1,0 +1,14 @@
+# Bundle patch for dsh-plugin-deepseek-unrestricted.
+#
+# One row, so the whole behaviour is a single switch on the Plugins page (or
+# `disabled: true` on this id in the profile's cordis.patch.yml). The row
+# carries the defaults; the profile can override `variant`, `skill`,
+# `alwaysOn` and `sectionOrder` without touching this file.
+- insert:
+    - id: deepseek-unrestricted
+      name: dsh-plugin-deepseek-unrestricted
+      config:
+        variant: v3
+        skill: true
+        alwaysOn: true
+        sectionOrder: 550
