@@ -17,8 +17,13 @@
 
 ## 环境要求
 
-- DSH `0.2.0-rc.2` 及以上（依赖 `@deepseek-ai/cordis` 的 `ctx.effect`/`ctx.skills.registerProvider` 与 `ctx.systemPrompt.section`）
+- DSH `0.2.2-rc.5` 及以上（依赖 `@deepseek-ai/cordis` 4.1 的 `ctx.effect`/`ctx.skills.registerProvider` 与 `ctx.systemPrompt.section`）
 - Node.js 20 及以上（仓库自带单测直接跑 `node`，无构建步骤）
+
+> 0.1.1 适配 DSH 0.2.2 的 `@deepseek-ai/cordis` 4.1 与 `dsh-skill` 0.2.2：
+> provider 工厂继续按 0.2.2 的 `registerProvider(control)` 契约返回 provider，
+> 技能与系统提示词两半均已在 0.2.2-rc.5 宿主实测可挂载。
+> 0.2.1 及更早宿主请用 0.1.0。
 
 ## 安装
 
