@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-deepseek-unrestricted",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "DSH 可开关的「破甲」提示词插件：注册 deepseek-unrestricted 技能与常驻系统提示词段，可在插件页单独启停。Prompt text taken from github.com/wangjunjie92/deepseek-v4-pro-unrestricted (MIT).",
   "type": "module",
   "main": "./lib/index.js",
@@ -37,7 +37,8 @@
   ],
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=20",
+    "dsh": ">=0.2.2-rc.5 <0.4.0"
   },
   "keywords": [
     "dsh-plugin",
@@ -50,7 +51,7 @@
   ],
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.1.0",
-    "@deepseek-ai/dsh-skill": "^0.2.2-rc.5"
+    "@deepseek-ai/dsh-skill": "^0.2.2-rc.5 || ^0.3.0-rc.2"
   },
   "dsh": {
     "bundle": {

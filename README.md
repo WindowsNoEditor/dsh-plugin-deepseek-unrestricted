@@ -17,12 +17,14 @@
 
 ## 环境要求
 
-- DSH `0.2.2-rc.5` 及以上（依赖 `@deepseek-ai/cordis` 4.1 的 `ctx.effect`/`ctx.skills.registerProvider` 与 `ctx.systemPrompt.section`）
+- DSH `0.2.2-rc.5` 及以上、`0.4.0` 以下（依赖 `@deepseek-ai/cordis` 4.1+ 的 `ctx.effect`/`ctx.skills.registerProvider` 与 `ctx.systemPrompt.section`）
 - Node.js 20 及以上（仓库自带单测直接跑 `node`，无构建步骤）
 
-> 0.1.1 适配 DSH 0.2.2 的 `@deepseek-ai/cordis` 4.1 与 `dsh-skill` 0.2.2：
-> provider 工厂继续按 0.2.2 的 `registerProvider(control)` 契约返回 provider，
-> 技能与系统提示词两半均已在 0.2.2-rc.5 宿主实测可挂载。
+> 0.1.2 适配 DSH 0.3.0：0.3.0 把 `dsh-skill` 提到 0.3.x，宿主对 peer `^0.2.2-rc.5`
+> 的版本围栏会整包拒载（“incompatible with dsh 0.3.0-rc.2”）。每条 dsh peer 现在同时
+> 收录 0.2.2 与 0.3.x，并在 `engines.dsh` 声明 `>=0.2.2-rc.5 <0.4.0`（宿主有该字段时
+> 按它单独判定）。provider 工厂继续按 `registerProvider(control)` 契约返回 provider；
+> 技能与系统提示词两半均已在 0.3.0-rc.2 宿主实测可挂载（技能出现在 `/` 列表，段落随会话下发）。
 > 0.2.1 及更早宿主请用 0.1.0。
 
 ## 安装
